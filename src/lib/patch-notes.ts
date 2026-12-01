@@ -11,6 +11,8 @@ import type { ClassId } from "./macros";
 export type Patch = { id: string; label: string; date?: string; official: boolean; summary: string };
 
 export const PATCHES: Patch[] = [
+  { id: "dec1", label: "Dec 1 hotfixes", date: "2026-12-01", official: true, summary: "Stamina gives 15 health per point, food, drink and potions restore 25% more, Touch of the Grave skips crowd control, many Mage proc fixes." },
+  { id: "nov25", label: "Nov 25 hotfixes", date: "2026-11-25", official: true, summary: "Balance talents reworked (Starlight Wrath, Moon and Stars, Dreamstate), pets can crit with basic attacks, Exorcism can crit." },
   { id: "nov23", label: "Nov 23 hotfixes", date: "2026-11-23", official: true, summary: "Mortal Strike needs its talent point, Incinerate gets Intensity, Chastise works in Shadowform." },
   { id: "nov20", label: "Nov 20 hotfixes", date: "2026-11-20", official: true, summary: "Blade Flurry copies Shank, Demonic Aegis stops snapshotting." },
   { id: "nov19", label: "Nov 19 hotfixes", date: "2026-11-19", official: true, summary: "Retribution Two-Handed Weapon Specialization boosts Holy damage too." },
@@ -41,6 +43,12 @@ const WANDS = "Wands need you to stand still for 0.5 seconds before they shoot."
 
 export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
   warrior: {
+    dec1: [
+      "Stamina gives 15 health per point above 20 (was 10). Bandages, food and healing potions heal 25% more, and drinks restore 25% more mana.",
+    ],
+    nov25: [
+      "Arms: Weaponmaster reapplies after you die in a battleground.",
+    ],
     nov23: [
       "Mortal Strike can't be used without its talent point, even though it stays in your spellbook.",
     ],
@@ -120,6 +128,14 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   paladin: {
+    dec1: [
+      "Stamina gives 15 health per point above 20 (was 10). Bandages, food and healing potions heal 25% more, and drinks restore 25% more mana.",
+    ],
+    nov25: [
+      "Judgements refresh from your attacks again under 20 seconds.",
+      "Exorcism can now crit.",
+      "Holy: Oath of Light lasts 60 minutes.",
+    ],
     nov19: [
       "Retribution: Two-Handed Weapon Specialization now also boosts all Holy damage with a two-hander.",
     ],
@@ -204,6 +220,13 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   hunter: {
+    dec1: [
+      "Stamina gives 15 health per point above 20 (was 10). Bandages, food and healing potions heal 25% more, and drinks restore 25% more mana.",
+    ],
+    nov25: [
+      "Pets can now crit with basic melee attacks (they couldn't before).",
+      "Beast Mastery: Summoned Hawks attack your target even with a Passive pet, go away with Dismiss Pet, and crit 5% more.",
+    ],
     nov11: [
       "Volley no longer triggers procs or keeps channeling while you move.",
     ],
@@ -276,6 +299,15 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   rogue: {
+    dec1: [
+      "Hack and Slash reapplies after you resurrect in a battleground.",
+      "Sap no longer raises weapon skill.",
+      "Stamina gives 15 health per point above 20 (was 10). Bandages, food and healing potions heal 25% more, and drinks restore 25% more mana.",
+    ],
+    nov25: [
+      "All poisons and Blinding Powder are Bind on Pickup for now.",
+      "Poised is removed properly when you Sap or Distract from Stealth.",
+    ],
     nov20: [
       "Combat: Blade Flurry now copies Shank's damage to a second target.",
     ],
@@ -321,6 +353,11 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   priest: {
+    dec1: [
+      "Soulstone no longer works with Spirit of Redemption.",
+      "Shadow Focus now raises Mana Burn's hit chance.",
+      "Stamina gives 15 health per point above 20 (was 10). Bandages, food and healing potions heal 25% more, and drinks restore 25% more mana.",
+    ],
     nov23: [
       "Shadow: Chastise works in Shadowform, and Dark Inspiration gives the right Spirit bonus from Mind Flay.",
       "Mind Vision no longer triggers procs.",
@@ -391,6 +428,13 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   shaman: {
+    dec1: [
+      "Windfury Totem grants its attack power on the attack itself.",
+      "Stamina gives 15 health per point above 20 (was 10). Bandages, food and healing potions heal 25% more, and drinks restore 25% more mana.",
+    ],
+    nov25: [
+      "Chain Lightning uses Clearcasting even with 5 Maelstrom Weapon stacks.",
+    ],
     nov17: [
       "Flurry no longer loses stacks when Windfury Totem attacks land.",
     ],
@@ -473,6 +517,12 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   mage: {
+    dec1: [
+      "Arcane: Frostfire Bolt no longer double-dips Arcane Blast stacks, and Clearcasting rolls are fixed.",
+      "Fire: a back-to-back Pyroblast no longer keeps Heating Up stacks.",
+      "Frost: Fingers of Frost rolls once per Blizzard wave, not once per target.",
+      "Stamina gives 15 health per point above 20 (was 10). Bandages, food and healing potions heal 25% more, and drinks restore 25% more mana.",
+    ],
     nov13: [
       "Frost Nova now breaks on proc damage and Blizzard damage.",
     ],
@@ -548,6 +598,17 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   warlock: {
+    dec1: [
+      "Succubus and Incubus have the right spell crit.",
+      "Affliction: Wrack no longer jumps onto your action bars when learned or on a spec swap.",
+      "Demonology: Demonic Sacrifice stays after login with a Demonic Pact pet.",
+      "Destruction: Bane of Havoc keeps working after a target change.",
+      "Stamina gives 15 health per point above 20 (was 10). Bandages, food and healing potions heal 25% more, and drinks restore 25% more mana.",
+    ],
+    nov25: [
+      "Pets can now crit with basic melee attacks (they couldn't before).",
+      "Succubus and Incubus crit was 5% too high; fixed.",
+    ],
     nov23: [
       "Destruction: Intensity now works on Incinerate.",
     ],
@@ -619,6 +680,19 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   druid: {
+    dec1: [
+      "Demoralizing Roar now tags the target for you.",
+      "Feral: Feral Charge (Cat) no longer breaks Prowl when it fails on No Path or Line of Sight.",
+      "Stamina gives 15 health per point above 20 (was 10). Bandages, food and healing potions heal 25% more, and drinks restore 25% more mana.",
+    ],
+    nov25: [
+      "Balance: Improved Wrath is now Starlight Wrath and also cuts Starfire's cast time by up to 0.5 sec.",
+      "Balance: Improved Moonfire is now Moon and Stars: Starfire has a 50/100% chance not to be pushed back by damage.",
+      "Balance: Improved Starfire is 2 ranks (8/15% stun). Druids with 3+ points there had all talents reset.",
+      "Balance: Moonfury is gone, replaced by Dreamstate (you get 20-100% of Innervate when you cast it on someone else).",
+      "Balance: Eclipse also adds 7/13/20% Wrath crit, Moonkin Form adds 10% Arcane and Nature damage.",
+      "Hurricane lands its last hit, and Genesis now boosts Hurricane and Tranquility.",
+    ],
     nov23: [
       "Feral: the 4-piece Feralheart bonus gives 4 energy every second for 5 seconds.",
     ],

@@ -229,8 +229,8 @@ const CAP: ForeverNote = {
 
 const RACIALS: ForeverNote = {
   title: "Racials retuned",
-  tag: "Nov 2 patch",
-  body: "Orc Blood Fury is a 2-minute cooldown and Command is back (+5% pet damage, replacing Savage). Troll Berserking lasts 15 seconds. Dwarves trade Earth Fury for Artisan's Precision (1% hit). Human crit is 1% and Spirit 10%. Tauren Endurance is 5% health, Plainsrunning no longer speeds mounts, and Tauren Warriors now get the right +5 Strength. Undead Dark Sacrifice no longer breaks crowd control. Skyborne High Order and Windshaper stats were corrected. Tauren Cultivation's cooldown now starts after the cast finishes (Nov 9). A burst macro with Blood Fury lines up with your other 2-minute cooldowns.",
+  tag: "Dec 1 patch",
+  body: "Orc Blood Fury is a 2-minute cooldown and Command is back (+5% pet damage, replacing Savage). Troll Berserking lasts 15 seconds. Dwarves trade Earth Fury for Artisan's Precision (1% hit). Human crit is 1% and Spirit 10%. Tauren Endurance is 5% health, Plainsrunning no longer speeds mounts, and Tauren Warriors now get the right +5 Strength. Undead Dark Sacrifice no longer breaks crowd control. Skyborne High Order and Windshaper stats were corrected. Tauren Cultivation's cooldown now starts after the cast finishes (Nov 9). A burst macro with Blood Fury lines up with your other 2-minute cooldowns. Undead Touch of the Grave no longer triggers on targets in breakable crowd control or roots, like Frost Nova (Dec 1).",
 };
 
 const WARRIOR_FOREVER: ForeverNote[] = [
@@ -386,6 +386,7 @@ const WARLOCK_FOREVER: ForeverNote[] = [
 ];
 
 const DRUID_FOREVER: ForeverNote[] = [
+  { title: "Balance talents reworked", tag: "Nov 25 patch", body: "Starlight Wrath (was Improved Wrath) speeds up Starfire too, Moon and Stars stops Starfire pushback, Improved Starfire is 2 ranks and Dreamstate replaced Moonfury. If you had 3+ points in Improved Starfire your talents were reset, so re-spend them before you raid." },
   { title: "Lacerate", tag: "New spell", body: "A Bear stacking bleed. Threat over time, not just a Maul dump." },
   { title: "Primal Bite is the capstone", tag: "Feral", body: "Berserk is gone (Oct 31). Primal Bite moved to row 7 and is the front-ok builder (Mangle’s job). If Primal Bite errors, the client may still say Mangle." },
   { title: "Eclipse", tag: "Balance", body: "Wrath shortens the next Starfires. Two keys, one loop. Moonfire remains the instant." },
@@ -414,7 +415,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "Macros in WoW Forever are Classic-era: 255 characters, no rotation brain, conditions checked left to right. The rules below are the ones that actually change how a warrior plays.",
     sections: [RANK, STARTATTACK, ...CORE.slice(0, 1), STANCE, ...CORE.slice(1, 3), COMBAT, ...CORE.slice(3)],
     foreverHeading: "What changed for warriors",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20 and Nov 23 patches. Victory Rush, baseline Tactical Mastery, and Charge in Defensive Stance are the three that actually change which macros you bind.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Victory Rush, baseline Tactical Mastery, and Charge in Defensive Stance are the three that actually change which macros you bind.",
     forever: WARRIOR_FOREVER,
   },
   paladin: {
@@ -422,7 +423,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "A paladin’s extra rule is Seals: Judgement no longer eats them, so your keys change.",
     sections: [rankExample("/cast Holy Strike", "Same rule for Flash of Light and Judgement."), STARTATTACK, SEALS, MOUSEHEAL, GCD, TARGETS, MODS, STOPCAST, SHOWTOOLTIP, CANNOT],
     foreverHeading: "What changed for paladins",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20 and Nov 23 patches. Holy Strike, Seal of Fury, Judgement that keeps the Seal, and baseline Consecration are the four that change which macros you bind.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Holy Strike, Seal of Fury, Judgement that keeps the Seal, and baseline Consecration are the four that change which macros you bind.",
     forever: PALADIN_FOREVER,
   },
   hunter: {
@@ -430,7 +431,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "A hunter’s extra rule is the pet: it does not assist like a retail pet. You send it, or it sits on a corpse.",
     sections: [rankExample("/cast Serpent Sting", "Hunters almost never want a downrank."), PET_ATTACK, AUTO_SHOT, PET_STANCES, GCD, TARGETS, MODS, COMBAT, SHOWTOOLTIP, CANNOT],
     foreverHeading: "What changed for hunters",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20 and Nov 23 patches. Aimed Shot is trained, the pet gained Assist, and Summon Hawk / Strider Kick sit on shared cooldowns.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Aimed Shot is trained, the pet gained Assist, and Summon Hawk / Strider Kick sit on shared cooldowns.",
     forever: HUNTER_FOREVER,
   },
   rogue: {
@@ -438,7 +439,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "A rogue’s extra rules are stealth, combo points, and /startattack so you never stand still between builders.",
     sections: [rankExample("/cast Sinister Strike", "A ranked icon from the spellbook will not upgrade when you train."), STARTATTACK, COMBO, STEALTH, GCD, TARGETS, MODS, COMBAT, SHOWTOOLTIP, CANNOT],
     foreverHeading: "What changed for rogues",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20 and Nov 23 patches. Shank, Mutilate, and Ghostly Strike into Ambush are the three that change which macros you bind.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Shank, Mutilate, and Ghostly Strike into Ambush are the three that change which macros you bind.",
     forever: ROGUE_FOREVER,
   },
   priest: {
@@ -446,7 +447,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "A priest’s extra rule is mouseover: never tab onto a friend if you can help it.",
     sections: [rankExample("/cast Flash Heal", "Downranks are a conscious choice, not a spellbook icon."), MOUSEHEAL, GCD, TARGETS, MODS, STOPCAST, SHOWTOOLTIP, CANNOT],
     foreverHeading: "What changed for priests",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20 and Nov 23 patches. Fear Ward for every race, SW:Death from the trainer, a Shadowform that actually has mana, and Penance / Prayer of Mending.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Fear Ward for every race, SW:Death from the trainer, a Shadowform that actually has mana, and Penance / Prayer of Mending.",
     forever: PRIEST_FOREVER,
   },
   shaman: {
@@ -454,7 +455,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "A shaman’s extra rules are a shared shock cooldown and a totem bar that finally drops four at once.",
     sections: [rankExample("/cast Lightning Bolt", "Healing Wave downranks are a separate bind if you want them."), SHOCKS, TOTEMS, STARTATTACK, MOUSEHEAL, GCD, TARGETS, MODS, STOPCAST, SHOWTOOLTIP, CANNOT],
     foreverHeading: "What changed for shaman",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20 and Nov 23 patches. Call of the Elements, Lightning Mastery, Riptide, Fire Nova as a spell, and a faster Lightning Bolt.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Call of the Elements, Lightning Mastery, Riptide, Fire Nova as a spell, and a faster Lightning Bolt.",
     forever: SHAMAN_FOREVER,
   },
   mage: {
@@ -462,7 +463,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "A mage’s extra rule is /stopcasting: a bolt in progress will eat Blink, Counterspell, and sheep if you let it.",
     sections: [rankExample("/cast Frostbolt", "Rank 1 Frostbolt as a snare is a different macro, on purpose."), STOPCAST, AUTO_SHOT, GCD, TARGETS, MODS, SHOWTOOLTIP, CANNOT],
     foreverHeading: "What changed for mages",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20 and Nov 23 patches. Frostfire Bolt is trained, Arcane Blast makes Arcane a spec, and Ice Lance exists for shatter windows.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Frostfire Bolt is trained, Arcane Blast makes Arcane a spec, and Ice Lance exists for shatter windows.",
     forever: MAGE_FOREVER,
   },
   warlock: {
@@ -470,7 +471,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "A warlock’s extra rule is the same as the hunter’s: the demon does not assist. You send it, or it sits on a corpse.",
     sections: [rankExample("/cast Shadow Bolt", "Corruption and Bane of Agony follow the same rule."), PET_ATTACK, BANES, GCD, TARGETS, MODS, STOPCAST, SHOWTOOLTIP, CANNOT],
     foreverHeading: "What changed for warlocks",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20 and Nov 23 patches. Agony and Doom are Banes, Destruction’s capstone is Incinerate, and the pet still needs /petattack on the filler.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Agony and Doom are Banes, Destruction’s capstone is Incinerate, and the pet still needs /petattack on the filler.",
     forever: WARLOCK_FOREVER,
   },
   druid: {
@@ -478,7 +479,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "A druid’s extra rules are numbered forms and mouseover heals so you can stay in Cat on the kill.",
     sections: [rankExample("/cast Rejuvenation", "Healing Touch downranks are a separate bind if you want them."), FORMS, STARTATTACK, MOUSEHEAL, GCD, TARGETS, MODS, SHOWTOOLTIP, CANNOT],
     foreverHeading: "What changed for druids",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20 and Nov 23 patches. Lacerate, Primal Bite, Eclipse, and Wild Growth are the ones that change keys.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Lacerate, Primal Bite, Eclipse, and Wild Growth are the ones that change keys.",
     forever: DRUID_FOREVER,
   },
 };
