@@ -11,6 +11,7 @@ import type { ClassId } from "./macros";
 export type Patch = { id: string; label: string; date?: string; official: boolean; summary: string };
 
 export const PATCHES: Patch[] = [
+  { id: "nov25", label: "Nov 25 hotfixes", date: "2026-11-25", official: true, summary: "Balance Druid talent rework (Dreamstate replaces Moonfury), Hawk and pet crit fixes, Exorcism can crit." },
   { id: "nov23", label: "Nov 23 hotfixes", date: "2026-11-23", official: true, summary: "Mortal Strike needs its talent point, Incinerate gets Intensity, Chastise works in Shadowform." },
   { id: "nov20", label: "Nov 20 hotfixes", date: "2026-11-20", official: true, summary: "Blade Flurry copies Shank, Demonic Aegis stops snapshotting." },
   { id: "nov19", label: "Nov 19 hotfixes", date: "2026-11-19", official: true, summary: "Retribution Two-Handed Weapon Specialization boosts Holy damage too." },
@@ -41,6 +42,9 @@ const WANDS = "Wands need you to stand still for 0.5 seconds before they shoot."
 
 export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
   warrior: {
+    nov25: [
+      "Arms: Weaponmaster reapplies properly after you die in a battleground.",
+    ],
     nov23: [
       "Mortal Strike can't be used without its talent point, even though it stays in your spellbook.",
     ],
@@ -120,6 +124,11 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   paladin: {
+    nov25: [
+      "Exorcism can crit, and Judgements refresh from attacks again.",
+      "Holy: Oath of Light lasts 60 minutes.",
+      "Summon Charger now also teaches Journeyman Riding.",
+    ],
     nov19: [
       "Retribution: Two-Handed Weapon Specialization now also boosts all Holy damage with a two-hander.",
     ],
@@ -204,6 +213,10 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   hunter: {
+    nov25: [
+      "Pets no longer have 0% crit on melee attacks.",
+      "Beast Mastery: Hawks attack even when your pet is on Passive, attack your target when idle, and lost crit is restored.",
+    ],
     nov11: [
       "Volley no longer triggers procs or keeps channeling while you move.",
     ],
@@ -276,6 +289,10 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   rogue: {
+    nov25: [
+      "Poisons and Blinding Powder are bind-on-pickup for now.",
+      "Poised no longer lingers after Sap or Distract in Stealth.",
+    ],
     nov20: [
       "Combat: Blade Flurry now copies Shank's damage to a second target.",
     ],
@@ -321,6 +338,9 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   priest: {
+    nov25: [
+      "The Quick and the Dead now makes Shadowform free.",
+    ],
     nov23: [
       "Shadow: Chastise works in Shadowform, and Dark Inspiration gives the right Spirit bonus from Mind Flay.",
       "Mind Vision no longer triggers procs.",
@@ -391,6 +411,9 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   shaman: {
+    nov25: [
+      "Chain Lightning now uses Clearcasting when you also have 5 Maelstrom Weapon stacks.",
+    ],
     nov17: [
       "Flurry no longer loses stacks when Windfury Totem attacks land.",
     ],
@@ -548,6 +571,10 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   warlock: {
+    nov25: [
+      "Pets no longer have 0% melee crit. Succubus and Incubus lost 5% extra crit they shouldn't have had.",
+      "Teach Summon Dreadsteed now also teaches Journeyman Riding.",
+    ],
     nov23: [
       "Destruction: Intensity now works on Incinerate.",
     ],
@@ -619,6 +646,13 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   druid: {
+    nov25: [
+      "Balance: Improved Wrath is now Starlight Wrath and also speeds up Starfire. Improved Moonfire is now Moon and Stars and protects Starfire from pushback.",
+      "Balance: Improved Starfire is 2 points (8/15% stun). Druids with 3 or more points got a talent reset.",
+      "Balance: Moonfury is gone. New Dreamstate gives you up to 100% of Innervate's benefit when you Innervate someone else.",
+      "Balance: Eclipse also gives Wrath up to 20% crit. Moonkin Form adds 10% Arcane and Nature damage.",
+      "Hurricane now lands its last hit. Genesis also boosts Hurricane and Tranquility.",
+    ],
     nov23: [
       "Feral: the 4-piece Feralheart bonus gives 4 energy every second for 5 seconds.",
     ],

@@ -1,7 +1,6 @@
 ## What's new
 
-- **Nov 17-23 hotfixes** are in the Patch notes tab for every class they touched.
-- **Warrior:** Mortal Strike no longer works without its talent point.
-- **Paladin:** Retribution's Two-Handed Weapon Specialization now boosts Holy damage too.
-- **Rogue, Priest, Warlock:** Blade Flurry copies Shank, Chastise works in Shadowform, and Intensity covers Incinerate.
-- **Shaman and Druid:** Flurry keeps its stacks through Windfury Totem, and the Feralheart 4-piece gives energy over time.
+- **Nov 25 hotfixes** are in the Patch notes tab for every class they touched.
+- **Balance Druid talents reworked:** Moonfury is replaced by Dreamstate, Improved Wrath is now Starlight Wrath, Improved Moonfire is Moon and Stars, and Improved Starfire is 2 points. The talent tree shows the new layout.
+- **Hunter and Warlock pets** crit on melee again, and Hawks attack even when your pet is on Passive.
+- **Paladin:** Exorcism can crit, and Oath of Light lasts an hour.

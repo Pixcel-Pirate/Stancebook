@@ -1,20 +1,20 @@
 [{"tree":"Balance","talents":[
-{"n":"Improved Wrath","t":1,"c":2,"r":5,"i":"spell_nature_abolishmagic","e":"Cuts Wrath's cast time by {0.1|0.5} sec and its Mana cost by {10|50}%.","s":"c"},
+{"n":"Starlight Wrath","t":1,"c":2,"r":5,"i":"spell_nature_abolishmagic","e":"Cuts Wrath and Starfire cast time by {0.1|0.5} sec and Wrath's Mana cost by {10|50}%.","s":"c"},
 {"n":"Genesis","t":1,"c":3,"r":5,"i":"spell_arcane_arcane03","e":"Raises periodic damage and healing from your spells and abilities by {2|10}%.","s":"n"},
 {"n":"Moonglow","t":2,"c":1,"r":3,"i":"spell_nature_sentinal","e":"Cuts the Mana cost of your damaging spells by {8|25}%.","s":"c"},
-{"n":"Improved Moonfire","t":2,"c":2,"r":2,"i":"spell_nature_starfall","e":"Raises Moonfire's damage and critical strike chance by {5|10}%.","s":"c"},
+{"n":"Moon and Stars","t":2,"c":2,"r":2,"i":"spell_nature_starfall","e":"Raises Moonfire's damage and crit chance by {5|10}%, and gives Starfire a {50|100}% chance to ignore pushback.","s":"c"},
 {"n":"Nature's Majesty","t":2,"c":3,"r":2,"i":"inv_staff_01","e":"Raises your spell and melee critical strike chance by {2|4}%.","s":"n"},
 {"n":"Nature's Reach","t":2,"c":4,"r":2,"i":"spell_nature_naturetouchgrow","e":"Boosts offensive Balance spell range by {10|20}% and hit chance by {2|4}%.","s":"c"},
 {"n":"Improved Entangling Roots","t":3,"c":1,"r":3,"i":"spell_nature_stranglevines","e":"Raises Entangling Roots damage by {25|75}%; its victims take {25|75}% more damage before breaking.","s":"c"},
 {"n":"Nature's Splendor","t":3,"c":3,"r":1,"i":"spell_nature_natureresistancetotem","e":"Lengthens Moonfire, Rejuvenation, Regrowth and Insect Swarm durations.","s":"n"},
 {"n":"Insect Swarm","t":4,"c":1,"r":1,"i":"spell_nature_insectswarm","e":"Lowers the target's attack hit chance by 2% and deals Nature damage over time.","s":"c"},
-{"n":"Vengeance","t":4,"c":2,"r":5,"i":"spell_nature_purge","e":"Raises the critical strike damage bonus of your Arcane and Nature spells by {20|100}%.","s":"c","p":"Improved Moonfire"},
-{"n":"Improved Starfire","t":4,"c":3,"r":5,"i":"spell_arcane_starfire","e":"Cuts Starfire's cast time by {0.1|0.5} sec and gives it a {3|15}% chance to stun for 3 sec.","s":"c"},
+{"n":"Vengeance","t":4,"c":2,"r":5,"i":"spell_nature_purge","e":"Raises the critical strike damage bonus of your Arcane and Nature spells by {20|100}%.","s":"c","p":"Moon and Stars"},
+{"n":"Improved Starfire","t":4,"c":3,"r":2,"i":"spell_arcane_starfire","e":"Gives Starfire an {8|15}% chance to stun the target for 3 sec.","s":"c"},
 {"n":"Overgrowth","t":5,"c":1,"r":2,"i":"inv_misc_herb_15","e":"Lets Entangling Roots affect {1|2} more targets.","s":"c"},
 {"n":"Nature's Grace","t":5,"c":2,"r":1,"i":"spell_nature_naturesblessing","e":"Non-periodic spell crits speed casting and cut global cooldown by 10%.","s":"c"},
-{"n":"Eclipse","t":5,"c":3,"r":3,"i":"ability_druid_eclipse","e":"Wrath cuts the cast time of your next 2 Starfires by {0.17|0.5} sec, stores 4 charges, lasts 15 sec.","s":"n"},
-{"n":"Moonfury","t":6,"c":2,"r":5,"i":"spell_nature_moonglow","e":"Raises damage from your Arcane and Nature spells by {2|10}%.","s":"c"},
-{"n":"Moonkin Form","t":7,"c":2,"r":1,"i":"spell_nature_forceofnature","e":"Moonkin Form boosts crit aura, item armor and Omen procs, but blocks healing.","s":"c"}
+{"n":"Eclipse","t":5,"c":3,"r":3,"i":"ability_druid_eclipse","e":"Wrath cuts the cast time of your next 2 Starfires by {0.17|0.5} sec (4 charges, 15 sec) and Wrath always has {7|20}% more crit chance.","s":"n"},
+{"n":"Dreamstate","t":6,"c":2,"r":5,"i":"ability_druid_dreamstate","e":"Innervate on another player also gives you {20|100}% of its benefit.","s":"n"},
+{"n":"Moonkin Form","t":7,"c":2,"r":1,"i":"spell_nature_forceofnature","e":"Moonkin Form adds 10% Arcane and Nature damage, a crit aura, item armor and Omen procs, but blocks healing.","s":"c"}
 ]},
 {"tree":"Feral Combat","talents":[
 {"n":"Ferocity","t":1,"c":2,"r":5,"i":"ability_hunter_pet_hyena","e":"Cuts the cost of Maul, Primal Bite, Swipe, Claw and Rake by {1|5} Rage or Energy.","s":"c"},
