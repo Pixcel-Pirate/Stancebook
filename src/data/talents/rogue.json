@@ -15,7 +15,7 @@
 {"n":"Venom","t":5,"c":2,"r":1,"i":"inv_sword_31","e":"Shank raises your Poison damage 30% and Poison chance 20% for 6 sec.","s":"n"},
 {"n":"Improved Kidney Shot","t":5,"c":3,"r":2,"i":"ability_rogue_kidneyshot","e":"Enemies stunned by Kidney Shot take {5|10}% more damage from your Poisons and attacks.","s":"c"},
 {"n":"Seal Fate","t":6,"c":3,"r":3,"i":"spell_shadow_chilltouch","e":"Crits from Combo Point builders have a {33|100}% chance to add an extra Combo Point.","s":"c"},
-{"n":"Mutilate","t":7,"c":2,"r":1,"i":"ability_rogue_deadlybrew","e":"Strike with both weapons for 90% weapon damage plus 39.6 each, 20% more vs poisoned targets. Adds 2 Combo Points.","s":"n","p":"Venom"}
+{"n":"Mutilate","t":7,"c":2,"r":1,"i":"ability_rogue_deadlybrew","e":"Strike with both weapons for 100% weapon damage plus 39.6 each, 50% more vs poisoned targets. Adds 2 Combo Points.","s":"n","p":"Venom"}
 ]},
 {"tree":"Combat","talents":[
 {"n":"Coup de Grace","t":1,"c":1,"r":3,"i":"ability_rogue_eviscerate","e":"Eviscerate and Death Mark deal {7|20}% more damage.","s":"n"},
@@ -31,7 +31,7 @@
 {"n":"Improved Kick","t":4,"c":1,"r":2,"i":"ability_kick","e":"Kick has a {50|100}% chance to silence the target for 2 sec.","s":"c"},
 {"n":"Flawless Execution","t":4,"c":2,"r":1,"i":"inv_sword_35","e":"Eviscerate costs 15 less Energy.","s":"n"},
 {"n":"Weapon Expertise","t":4,"c":3,"r":2,"i":"spell_holy_blessingofstrength","e":"Your attacks are dodged and parried {1|2}% less.","s":"c","p":"Precision"},
-{"n":"Aggression","t":4,"c":4,"r":3,"i":"ability_racial_avatar","e":"Sinister Strike and Eviscerate deal {5|15}% more damage.","s":"c"},
+{"n":"Aggression","t":4,"c":4,"r":3,"i":"ability_racial_avatar","e":"Sinister Strike and Eviscerate deal {10|30}% more damage.","s":"c"},
 {"n":"Dual Wield Specialization","t":5,"c":1,"r":2,"i":"ability_dualwield","e":"Off-hand damage raised by {25|50}%.","s":"c"},
 {"n":"Blade Flurry","t":5,"c":2,"r":1,"i":"ability_warrior_punishingblow","e":"Boosts melee attack speed and cleaves one extra nearby enemy for 15 seconds.","s":"c"},
 {"n":"Hack and Slash","t":5,"c":3,"r":5,"i":"inv_sword_27","e":"Axe/Sword: {1|5}% extra attack chance. Dagger/Fist: {1|5}% crit chance. Mace: ignores {3|15}% of target armor.","s":"c"},
@@ -54,7 +54,7 @@
 {"n":"Quick Getaway","t":4,"c":3,"r":2,"i":"ability_rogue_blackjack","e":"Sap hits 1 more target, and you gain {15|30}% speed for 3 sec after Sap.","s":"n"},
 {"n":"Heightened Senses","t":5,"c":1,"r":2,"i":"ability_ambush","e":"Increases Stealth detection as if you were {1|3} levels higher and reduces chance to be hit by spells and ranged attacks by {2|4}%.","s":"c"},
 {"n":"Preparation","t":5,"c":2,"r":1,"i":"spell_shadow_antishadow","e":"Immediately resets the cooldowns of your other Rogue abilities."},
-{"n":"Hemorrhage","t":5,"c":3,"r":1,"i":"spell_shadow_lifedrain","e":"Strike that makes the target take 15% more damage from Rupture and Garrote.","s":"c"},
-{"n":"Boot Knife","t":6,"c":2,"r":5,"i":"inv_sword_32","e":"Shank has a {20|100}% chance to add 2 Combo Points.","s":"n"},
+{"n":"Hemorrhage","t":5,"c":3,"r":1,"i":"spell_shadow_lifedrain","e":"Strike for 145% weapon damage (210% with a dagger); the target takes 40% more damage from Rupture and Garrote.","s":"c"},
+{"n":"Boot Knife","t":6,"c":2,"r":5,"i":"inv_sword_32","e":"Shank has a {20|100}% chance to add 2 Combo Points and make your next finisher cost 10 less Energy.","s":"n"},
 {"n":"Death Mark","t":7,"c":2,"r":1,"i":"ability_creature_cursed_02","e":"Finisher that stores a share of your damage for 6 sec, then detonates it. More Combo Points store more.","s":"n"}
 ]}]

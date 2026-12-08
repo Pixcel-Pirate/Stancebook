@@ -270,6 +270,7 @@ const HUNTER_FOREVER: ForeverNote[] = [
   RACIALS,
   { title: "Shots hit harder, traps share a cooldown", tag: "Nov 2 patch", body: "Aimed Shot bonus damage roughly doubled, Arcane Shot and Serpent Sting hit harder, and Aspect of the Hawk gives more ranged power. All traps now share a 30-second cooldown, so one trap key is enough. Only one Hunter's Mark fits on a target." },
   { title: "Tank pets retuned", tag: "Nov 10 patch", body: "Pets were getting 150% health by mistake and now have 115%. Arcane Shot and Summon Hawk cost 11% of base mana, and the Hawk hits about 80% harder. Your pet macros stay the same." },
+  { title: "Hunter damage toned down", tag: "Dec 7 patch", body: "Arcane Shot, the Hawk and Hunter's Mark all hit less, and Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot, so don't bind them to fire back to back." },
   CAP,
 ];
 
@@ -287,6 +288,7 @@ const ROGUE_FOREVER: ForeverNote[] = [
   { title: "Talent trees reshuffled", tag: "Nov 4 patch", body: "Venom makes Shank boost your poisons, so Shank on cooldown matters even more for Assassination. Mutilate now needs Venom. Boot Knife lets Shank add 2 combo points in Subtlety. Your macros don't change." },
   { title: "Shank and poison fixes", tag: "Nov 16 patch", body: "Shank no longer wipes combo points from another target, and poison ranks can't go above max. Your macros don't change." },
   { title: "Blade Flurry copies Shank", tag: "Nov 20 patch", body: "Blade Flurry now copies Shank's damage too, so keep pressing Shank on cooldown while it's up." },
+  { title: "Rogue damage buffs", tag: "Dec 7 patch", body: "Eviscerate, Rupture and both poisons hit harder, and Hemorrhage is now a real builder for Subtlety. Keep poisons up and Rupture rolling. Your keys stay the same." },
   CAP,
 ];
 
@@ -306,6 +308,7 @@ const PALADIN_FOREVER: ForeverNote[] = [
   RACIALS,
   { title: "Salvation and Blessing of Light are gone", tag: "Nov 2 patch", body: "Salvation, Mass Salvation, Revoke and Blessing of Light were removed. Delete any macro that casts them. Righteous Fury is learned at level 10 and adds 33% threat, and Judgement of Fury taunts for 3 seconds." },
   { title: "Judgement is ranged", tag: "Nov 13 patch", body: "Judgement uses your ranged hit chance since Nov 11, and Judgement of Command now counts as a melee hit with on-hit effects. Your Judgement keys don't change." },
+  { title: "Tank threat retuned", tag: "Dec 7 patch", body: "Righteous Fury now gives 80% threat, while Seal of Fury, Judgement of Fury and Holy Shield do less damage. Keep Righteous Fury up when you tank." },
   CAP,
 ];
 
@@ -326,6 +329,7 @@ const PRIEST_FOREVER: ForeverNote[] = [
   { title: "Shield and Death changes", tag: "Nov 2 patch", body: "Power Word: Shield can be replaced by an equal or higher rank. Shadow Word: Death hurts you for 30% of your health if the target lives, but not on a miss. Binding Heal is gone; the Holy Binding talent heals you when your Flash Heal heals someone else, so a mouseover Flash Heal covers it." },
   { title: "Vampiric Embrace heals less", tag: "Nov 16 patch", body: "Vampiric Embrace heals the party for 10% of your Shadow damage (was 20%), and you get twice that. Gnome Confounding Flash and Twilight Focus work in Shadowform." },
   { title: "Chastise in Shadowform", tag: "Nov 23 patch", body: "Chastise now works in Shadowform, so a Shadow priest can keep it on a key. Dark Inspiration gives the right Spirit from Mind Flay." },
+  { title: "Shadow buffs", tag: "Dec 7 patch", body: "Shadow Weaving is 3% per stack and Improved Mind Flay ramps harder, so let Mind Flay channel fully." },
   CAP,
 ];
 
@@ -347,6 +351,7 @@ const SHAMAN_FOREVER: ForeverNote[] = [
   { title: "Totemic Call, not Projection", tag: "Nov 4 patch", body: "Totemic Projection is gone. Totemic Call pulls your totems to where you stand, so the macro is a plain /cast with no cursor. Riptide is now only a HoT on a 12-second cooldown." },
   { title: "Enhancement wants Strength", tag: "Nov 10 patch", body: "Stormstrike now does 100% weapon damage on an 8-second cooldown, and Maelstrom Weapon procs 6 to 10 times a minute. Strength is the best stat again, and imbues and weapon totems stack." },
   { title: "Windfury Totem fixed", tag: "Nov 16 patch", body: "Windfury Totem procs from every melee ability, respects armor, has an internal cooldown and gives Warriors rage. Maelstrom Weapon is used up by one cast." },
+  { title: "Elemental mana relief", tag: "Dec 7 patch", body: "Call of Thunder halves Lightning Bolt and Chain Lightning mana costs, and Lightning Mastery comes back every 2 minutes." },
   CAP,
 ];
 
@@ -404,6 +409,7 @@ const DRUID_FOREVER: ForeverNote[] = [
   { title: "Restoration and Balance", tag: "Nov 2 patch", body: "Swiftmend only eats your own HoTs. Starfire hits about 40% harder. Moonkin Aura and Leader of the Pack don't stack with each other." },
   { title: "Bloom heals again", tag: "Nov 6 patch", body: "Bloom now heals its target. Shadowmelded Night Elves no longer get Ravage and Pounce, so open from Prowl as normal." },
   { title: "Wild Growth doubled", tag: "Nov 16 patch", body: "Wild Growth heals twice as much and can't be cast while moving, and Nature's Swiftness makes it instant. Rend and Tear and Genesis now count Pounce's bleed." },
+  { title: "Bear threat moved to armor", tag: "Dec 7 patch", body: "Bears get more dodge and armor, but Maul, Lacerate and Primal Bite make less threat. Stack Lacerate early on a pull." },
   CAP,
 ];
 
@@ -415,7 +421,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "Macros in WoW Forever are Classic-era: 255 characters, no rotation brain, conditions checked left to right. The rules below are the ones that actually change how a warrior plays.",
     sections: [RANK, STARTATTACK, ...CORE.slice(0, 1), STANCE, ...CORE.slice(1, 3), COMBAT, ...CORE.slice(3)],
     foreverHeading: "What changed for warriors",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Victory Rush, baseline Tactical Mastery, and Charge in Defensive Stance are the three that actually change which macros you bind.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25, Dec 1, Dec 3 and Dec 7 patches. Victory Rush, baseline Tactical Mastery, and Charge in Defensive Stance are the three that actually change which macros you bind.",
     forever: WARRIOR_FOREVER,
   },
   paladin: {
@@ -423,7 +429,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "A paladin’s extra rule is Seals: Judgement no longer eats them, so your keys change.",
     sections: [rankExample("/cast Holy Strike", "Same rule for Flash of Light and Judgement."), STARTATTACK, SEALS, MOUSEHEAL, GCD, TARGETS, MODS, STOPCAST, SHOWTOOLTIP, CANNOT],
     foreverHeading: "What changed for paladins",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Holy Strike, Seal of Fury, Judgement that keeps the Seal, and baseline Consecration are the four that change which macros you bind.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25, Dec 1, Dec 3 and Dec 7 patches. Holy Strike, Seal of Fury, Judgement that keeps the Seal, and baseline Consecration are the four that change which macros you bind.",
     forever: PALADIN_FOREVER,
   },
   hunter: {
@@ -431,7 +437,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "A hunter’s extra rule is the pet: it does not assist like a retail pet. You send it, or it sits on a corpse.",
     sections: [rankExample("/cast Serpent Sting", "Hunters almost never want a downrank."), PET_ATTACK, AUTO_SHOT, PET_STANCES, GCD, TARGETS, MODS, COMBAT, SHOWTOOLTIP, CANNOT],
     foreverHeading: "What changed for hunters",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Aimed Shot is trained, the pet gained Assist, and Summon Hawk / Strider Kick sit on shared cooldowns.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25, Dec 1, Dec 3 and Dec 7 patches. Aimed Shot is trained, the pet gained Assist, and Summon Hawk / Strider Kick sit on shared cooldowns.",
     forever: HUNTER_FOREVER,
   },
   rogue: {
@@ -439,7 +445,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "A rogue’s extra rules are stealth, combo points, and /startattack so you never stand still between builders.",
     sections: [rankExample("/cast Sinister Strike", "A ranked icon from the spellbook will not upgrade when you train."), STARTATTACK, COMBO, STEALTH, GCD, TARGETS, MODS, COMBAT, SHOWTOOLTIP, CANNOT],
     foreverHeading: "What changed for rogues",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Shank, Mutilate, and Ghostly Strike into Ambush are the three that change which macros you bind.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25, Dec 1, Dec 3 and Dec 7 patches. Shank, Mutilate, and Ghostly Strike into Ambush are the three that change which macros you bind.",
     forever: ROGUE_FOREVER,
   },
   priest: {
@@ -447,7 +453,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "A priest’s extra rule is mouseover: never tab onto a friend if you can help it.",
     sections: [rankExample("/cast Flash Heal", "Downranks are a conscious choice, not a spellbook icon."), MOUSEHEAL, GCD, TARGETS, MODS, STOPCAST, SHOWTOOLTIP, CANNOT],
     foreverHeading: "What changed for priests",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Fear Ward for every race, SW:Death from the trainer, a Shadowform that actually has mana, and Penance / Prayer of Mending.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25, Dec 1, Dec 3 and Dec 7 patches. Fear Ward for every race, SW:Death from the trainer, a Shadowform that actually has mana, and Penance / Prayer of Mending.",
     forever: PRIEST_FOREVER,
   },
   shaman: {
@@ -455,7 +461,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "A shaman’s extra rules are a shared shock cooldown and a totem bar that finally drops four at once.",
     sections: [rankExample("/cast Lightning Bolt", "Healing Wave downranks are a separate bind if you want them."), SHOCKS, TOTEMS, STARTATTACK, MOUSEHEAL, GCD, TARGETS, MODS, STOPCAST, SHOWTOOLTIP, CANNOT],
     foreverHeading: "What changed for shaman",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Call of the Elements, Lightning Mastery, Riptide, Fire Nova as a spell, and a faster Lightning Bolt.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25, Dec 1, Dec 3 and Dec 7 patches. Call of the Elements, Lightning Mastery, Riptide, Fire Nova as a spell, and a faster Lightning Bolt.",
     forever: SHAMAN_FOREVER,
   },
   mage: {
@@ -463,7 +469,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "A mage’s extra rule is /stopcasting: a bolt in progress will eat Blink, Counterspell, and sheep if you let it.",
     sections: [rankExample("/cast Frostbolt", "Rank 1 Frostbolt as a snare is a different macro, on purpose."), STOPCAST, AUTO_SHOT, GCD, TARGETS, MODS, SHOWTOOLTIP, CANNOT],
     foreverHeading: "What changed for mages",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Frostfire Bolt is trained, Arcane Blast makes Arcane a spec, and Ice Lance exists for shatter windows.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25, Dec 1, Dec 3 and Dec 7 patches. Frostfire Bolt is trained, Arcane Blast makes Arcane a spec, and Ice Lance exists for shatter windows.",
     forever: MAGE_FOREVER,
   },
   warlock: {
@@ -471,7 +477,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "A warlock’s extra rule is the same as the hunter’s: the demon does not assist. You send it, or it sits on a corpse.",
     sections: [rankExample("/cast Shadow Bolt", "Corruption and Bane of Agony follow the same rule."), PET_ATTACK, BANES, GCD, TARGETS, MODS, STOPCAST, SHOWTOOLTIP, CANNOT],
     foreverHeading: "What changed for warlocks",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Agony and Doom are Banes, Destruction’s capstone is Incinerate, and the pet still needs /petattack on the filler.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25, Dec 1, Dec 3 and Dec 7 patches. Agony and Doom are Banes, Destruction’s capstone is Incinerate, and the pet still needs /petattack on the filler.",
     forever: WARLOCK_FOREVER,
   },
   druid: {
@@ -479,7 +485,7 @@ const GUIDES: Record<ClassId, ClassGuide> = {
     intro: "A druid’s extra rules are numbered forms and mouseover heals so you can stay in Cat on the kill.",
     sections: [rankExample("/cast Rejuvenation", "Healing Touch downranks are a separate bind if you want them."), FORMS, STARTATTACK, MOUSEHEAL, GCD, TARGETS, MODS, SHOWTOOLTIP, CANNOT],
     foreverHeading: "What changed for druids",
-    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25 and Dec 1 patches. Lacerate, Primal Bite, Eclipse, and Wild Growth are the ones that change keys.",
+    foreverIntro: "Updated with the Sept 24, Oct 1, Oct 8, Oct 15, Oct 26, Nov 2, Nov 6, Nov 10, Nov 13, Nov 16, Nov 20, Nov 23, Nov 25, Dec 1, Dec 3 and Dec 7 patches. Lacerate, Primal Bite, Eclipse, and Wild Growth are the ones that change keys.",
     forever: DRUID_FOREVER,
   },
 };

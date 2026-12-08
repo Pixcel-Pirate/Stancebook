@@ -11,6 +11,8 @@ import type { ClassId } from "./macros";
 export type Patch = { id: string; label: string; date?: string; official: boolean; summary: string };
 
 export const PATCHES: Patch[] = [
+  { id: "dec7", label: "Dec 4-7 class tuning", date: "2026-12-07", official: true, summary: "Hunter damage nerfed, Rogue buffed, Bear and Paladin tank threat retuned, Shadow and Elemental buffs." },
+  { id: "dec3", label: "Dec 3 hotfixes", date: "2026-12-03", official: true, summary: "Eye for an Eye, Relentless Strikes and Demonic Aegis bug fixes." },
   { id: "dec1", label: "Dec 1 hotfixes", date: "2026-12-01", official: true, summary: "Stamina gives 15 health per point, food, drink and potions restore 25% more, Touch of the Grave skips crowd control, many Mage proc fixes." },
   { id: "nov25", label: "Nov 25 hotfixes", date: "2026-11-25", official: true, summary: "Balance talents reworked (Starlight Wrath, Moon and Stars, Dreamstate), pets can crit with basic attacks, Exorcism can crit." },
   { id: "nov23", label: "Nov 23 hotfixes", date: "2026-11-23", official: true, summary: "Mortal Strike needs its talent point, Incinerate gets Intensity, Chastise works in Shadowform." },
@@ -128,6 +130,15 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   paladin: {
+    dec7: [
+      "Righteous Fury gives 80% threat (was 33%). Improved Righteous Fury is 4/8/12% less damage taken.",
+      "Seal of Fury, Judgement of Fury and Holy Shield do about 18% less damage. Seal of Fury turns all of its damage into an absorb (was half).",
+      "Holy: Holy Shock heals 20% more, and Oath of Light is about 50% stronger.",
+    ],
+    dec3: [
+      "Retribution: Eye for an Eye hits the enemy that crit you and ignores crits from HoTs.",
+      "Sanctified Judgements no longer returns extra mana with Benediction.",
+    ],
     dec1: [
       "Stamina gives 15 health per point above 20 (was 10). Bandages, food and healing potions heal 25% more, and drinks restore 25% more mana.",
     ],
@@ -220,6 +231,12 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   hunter: {
+    dec7: [
+      "Arcane Shot does about 30% less damage, Summon Hawk about 25% less.",
+      "Hunter's Mark and Trueshot Aura give 90 ranged Attack Power (were 143 and 100).",
+      "Lone Wolf is 15% (was 20%). Volley has a 30 second cooldown.",
+      "Strider Kick shares a cooldown with Aimed Shot and Multi-Shot.",
+    ],
     dec1: [
       "Stamina gives 15 health per point above 20 (was 10). Bandages, food and healing potions heal 25% more, and drinks restore 25% more mana.",
     ],
@@ -299,6 +316,16 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   rogue: {
+    dec7: [
+      "Eviscerate hits 11% harder, Rupture 18%, Deadly Poison 35%, Instant Poison 20%.",
+      "Assassination: Mutilate does 100% weapon damage and 50% more on poisoned targets.",
+      "Combat: Aggression is 10/20/30%.",
+      "Subtlety: Hemorrhage does 145% weapon damage (210% with a dagger) and boosts Rupture and Garrote 40%. Boot Knife makes your next finisher 10 energy cheaper. Death Mark stores 50% more.",
+    ],
+    dec3: [
+      "Assassination: Relentless Strikes no longer always counts as 5 out of 5.",
+      "Subtlety: Preparation now resets Shank.",
+    ],
     dec1: [
       "Hack and Slash reapplies after you resurrect in a battleground.",
       "Sap no longer raises weapon skill.",
@@ -353,6 +380,9 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   priest: {
+    dec7: [
+      "Shadow: Shadow Weaving is 3% per stack (was 2%). Improved Mind Flay is 18/25% per tick (was 10/20%).",
+    ],
     dec1: [
       "Soulstone no longer works with Spirit of Redemption.",
       "Shadow Focus now raises Mana Burn's hit chance.",
@@ -428,6 +458,10 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   shaman: {
+    dec7: [
+      "Elemental: Call of Thunder halves Lightning Bolt and Chain Lightning mana cost. Lightning Mastery has a 2 minute cooldown (was 3).",
+      "Enhancement: Maelstrom Weapon adds up to 9% spell hit and 3% Lightning Bolt damage per stack.",
+    ],
     dec1: [
       "Windfury Totem grants its attack power on the attack itself.",
       "Stamina gives 15 health per point above 20 (was 10). Bandages, food and healing potions heal 25% more, and drinks restore 25% more mana.",
@@ -598,6 +632,9 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   warlock: {
+    dec3: [
+      "Demonology: Demonic Aegis no longer drops Demon Skin or Demon Armor when you enter or leave an instance.",
+    ],
     dec1: [
       "Succubus and Incubus have the right spell crit.",
       "Affliction: Wrack no longer jumps onto your action bars when learned or on a spec swap.",
@@ -680,6 +717,10 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   druid: {
+    dec7: [
+      "Feral: Natural Reaction is up to 10% dodge, Thick Hide up to 3 armor per level, and Lacerate does 20% weapon damage per stack.",
+      "Feral: Maul, Lacerate and Primal Bite make less threat.",
+    ],
     dec1: [
       "Demoralizing Roar now tags the target for you.",
       "Feral: Feral Charge (Cat) no longer breaks Prowl when it fails on No Path or Line of Sight.",

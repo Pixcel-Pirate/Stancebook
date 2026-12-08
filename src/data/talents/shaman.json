@@ -11,7 +11,7 @@
 {"n":"Eye of the Storm","t":4,"c":2,"r":3,"i":"spell_nature_eyeofthestorm","e":"Gives Lightning Bolt, Chain Lightning and Lava Burst a {23|70}% chance to keep casting when damaged.","s":"c"},
 {"n":"Earthbound","t":4,"c":4,"r":1,"i":"spell_nature_stranglevines","e":"Earthbind Totem immobilizes nearby enemies for five seconds when cast.","s":"n"},
 {"n":"Elemental Reach","t":5,"c":1,"r":2,"i":"spell_nature_stormreach","e":"Adds {3|6} yards to Lightning Bolt, Chain Lightning, Fire Nova and Lava Burst; Totemic Projection cooldown drops {10|20} sec.","s":"c"},
-{"n":"Call of Thunder","t":5,"c":2,"r":1,"i":"spell_nature_callstorm","e":"Raises Lightning Bolt and Chain Lightning critical strike chance by 5%.","s":"c"},
+{"n":"Call of Thunder","t":5,"c":2,"r":1,"i":"spell_nature_callstorm","e":"Raises Lightning Bolt and Chain Lightning crit chance by 5% and cuts their Mana cost by 50%.","s":"c"},
 {"n":"Lightning Overload","t":5,"c":3,"r":3,"i":"spell_nature_lightningoverload","e":"Gives Lightning Bolt and Chain Lightning a {3|10}% chance to cast a free half-damage copy on the same target.","s":"n","p":"Elemental Alacrity"},
 {"n":"Elemental Fury","t":6,"c":3,"r":5,"i":"spell_fire_volcano","e":"Gives Searing and Magma Totems and Fire, Frost and Nature spells a {20|100}% critical strike damage bonus.","s":"c","p":"Lightning Overload"},
 {"n":"Lightning Mastery","t":7,"c":2,"r":1,"i":"spell_nature_wispheal","e":"Shortens Lightning Bolt casts by 0.5 sec and frees Chain Lightning's cooldown for 15 sec.","s":"c"}
@@ -33,7 +33,7 @@
 {"n":"Spirit Weapons","t":5,"c":1,"r":1,"i":"ability_parry","e":"Adds parry chance; threat changes based on Rockbiter Weapon being active.","s":"c"},
 {"n":"Mental Quickness","t":5,"c":2,"r":2,"i":"spell_nature_sleep","e":"Raises spell damage and healing by up to {15|30}% of your Intellect.","s":"n"},
 {"n":"Improved Stormstrike","t":5,"c":3,"r":2,"i":"spell_shaman_improvedstormstrike","e":"Gives a {50|100}% chance of 50% mana regen while casting for 15 sec, and a {50|100}% chance to reset Stormstrike's cooldown on dodge or parry.","s":"n","p":"Stormstrike"},
-{"n":"Maelstrom Weapon","t":6,"c":3,"r":5,"i":"spell_shaman_maelstromweapon","e":"Melee hits can trigger it {6|10} times a minute; each stack cuts your next Lightning Bolt's cast time and mana by 20%, up to 5 stacks.","s":"n"},
+{"n":"Maelstrom Weapon","t":6,"c":3,"r":5,"i":"spell_shaman_maelstromweapon","e":"Melee hits can trigger it {6|10} times a minute; each stack cuts your next Lightning Bolt's cast time and mana by 20% and adds 3% damage, up to 5 stacks. Also {1|9}% spell hit.","s":"n"},
 {"n":"Rage of the Farseer","t":7,"c":2,"r":1,"i":"spell_nature_bloodlust","e":"Thirty percent attack speed boost for 25 seconds on a three-minute cooldown.","s":"n","p":"Mental Quickness"}
 ]},
 {"tree":"Restoration","talents":[

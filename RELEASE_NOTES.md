@@ -1,6 +1,6 @@
 ## What's new
 
-- **Nov 25 hotfixes:** the Druid Balance tree is updated with Starlight Wrath, Moon and Stars, a 2-rank Improved Starfire and Dreamstate in place of Moonfury.
-- **Dec 1 hotfixes:** added for every class, including 15 health per Stamina, stronger food and drink, and Mage proc fixes.
-- **Pets:** Hunter and Warlock pets can now crit with basic attacks.
-- **Racials:** Undead Touch of the Grave no longer triggers on crowd-controlled or rooted targets.
+- **Dec 4-7 class tuning:** Hunter damage is toned down, Rogues hit harder (Eviscerate, Rupture, poisons, Hemorrhage), Bear and Paladin tank threat is retuned, and Shadow Priest and Elemental Shaman get buffs.
+- **Dec 3 hotfixes:** Eye for an Eye, Relentless Strikes, Shank with Preparation and Demonic Aegis fixes.
+- **Dec 1 and Nov 25 hotfixes** (from last week): Stamina gives more health, and Balance Druid talents are reworked.
+- **Talents** show the new numbers for the tuned talents.

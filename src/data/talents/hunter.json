@@ -25,7 +25,7 @@
 {"n":"Careful Aim","t":2,"c":3,"r":5,"i":"ability_hunter_zenarchery","e":"Attack Power increases by {20|100}% of your Intellect.","s":"n"},
 {"n":"Rapid Killing","t":3,"c":1,"r":2,"i":"ability_hunter_rapidkilling","e":"Rapid Fire cooldown -{1|2} min; kills or Serpent Sting deaths grant +{10|20}% next-Shot damage for 20 sec.","s":"n"},
 {"n":"Improved Arcane Shot","t":3,"c":2,"r":5,"i":"ability_impalingbolt","e":"Arcane Shot cooldown -{0.3|1.5} sec.","s":"c"},
-{"n":"Lone Wolf","t":3,"c":4,"r":1,"i":"ability_mount_whitedirewolf","e":"Deal bonus damage with all attacks while you have no active pet.","s":"n"},
+{"n":"Lone Wolf","t":3,"c":4,"r":1,"i":"ability_mount_whitedirewolf","e":"Deal 15% more damage with all attacks while you have no active pet.","s":"n"},
 {"n":"Trueshot Aura","t":4,"c":2,"r":1,"i":"ability_trueshot","e":"Party members within range gain bonus ranged attack power.","s":"c"},
 {"n":"Mortal Shots","t":4,"c":3,"r":5,"i":"ability_piercedamage","e":"Critical strike damage bonus on all ranged abilities increases by {6|30}%.","s":"c","p":"Careful Aim"},
 {"n":"Improved Serpent Sting","t":4,"c":4,"r":5,"i":"ability_hunter_quickshot","e":"Serpent Sting damage increases by {2|10}%."},

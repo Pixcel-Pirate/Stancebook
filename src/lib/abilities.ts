@@ -326,7 +326,7 @@ const DATA: Record<ClassId, Row[]> = {
     ["Chain Heal", "spell_nature_healingwavegreater", "2.5 sec cast · 40 yd", "Heal that jumps to up to 2 more allies, half strength each jump."],
     ["Call of the Spirits", "spell_shaman_dropall_03", "3 sec cast · Forever", "New in Forever, trained at 40. A third set of four totems in one cast."],
     ["Grace of Air Totem", "spell_nature_invisibilitytotem", "Instant · Air totem", "Raises Agility for nearby group members. Doesn't stack with other Air totems."],
-    ["Lightning Mastery", "spell_nature_wispheal", "Instant · 3 min cooldown · Talent", "Talent (Elemental Combat, 30 points). Briefly speeds up Lightning Bolt and removes Chain Lightning's cooldown."],
+    ["Lightning Mastery", "spell_nature_wispheal", "Instant · 2 min cooldown · Talent", "Talent (Elemental Combat, 30 points). Briefly speeds up Lightning Bolt and removes Chain Lightning's cooldown."],
     ["Stormstrike", "ability_shaman_stormstrike", "Instant · 8 sec cooldown · Melee · Talent", "Talent (Enhancement, 15 points). Melee strike that empowers your next Lightning Bolt, Chain Lightning or Earth Shock."],
     ["Rage of the Farseer", "spell_nature_bloodlust", "Instant · 3 min cooldown · Talent", "Talent (Enhancement, 30 points). New in Forever. Raises your attack speed for a short time."],
     ["Water Shield", "ability_shaman_watershield", "Instant · Talent", "Talent (Restoration, 10 points). New in Forever. Three water globes that restore mana when you are hit."],

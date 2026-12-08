@@ -28,7 +28,7 @@
 {"n":"Shield Specialization","t":3,"c":3,"r":2,"i":"inv_shield_06","e":"Increases shield absorb by {15|30}%; blocks have a {50|100}% chance to restore 4% max mana, once every 3 sec.","s":"c","p":"Redoubt"},
 {"n":"Toughness","t":3,"c":4,"r":5,"i":"spell_holy_devotion","e":"Increases your armor from items by {2|10}%."},
 {"n":"Swift Judgement","t":4,"c":1,"r":1,"i":"ability_paladin_judgementred","e":"Judge with your active Seal without using it up. 1 min cooldown.","s":"n","p":"Templar's Bulwark"},
-{"n":"Improved Righteous Fury","t":4,"c":2,"r":3,"i":"spell_holy_sealoffury","e":"Reduces all damage taken by {3|9}% while Righteous Fury is active.","s":"c"},
+{"n":"Improved Righteous Fury","t":4,"c":2,"r":3,"i":"spell_holy_sealoffury","e":"Reduces all damage taken by {4|12}% while Righteous Fury is active.","s":"c"},
 {"n":"Anticipation","t":4,"c":3,"r":5,"i":"spell_magic_lesserinvisibilty","e":"Increases your Defense Skill by {4|20}.","s":"c"},
 {"n":"Stoicism","t":5,"c":1,"r":2,"i":"spell_holy_stoicism","e":"Reduces Stun and Charm durations on you by {10|20}%.","s":"n"},
 {"n":"Holy Shield","t":5,"c":2,"r":1,"i":"spell_holy_blessingofprotection","e":"+30% block chance for 10 sec; each block deals Holy damage. 4 charges.","s":"c"},
