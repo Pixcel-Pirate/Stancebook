@@ -11,6 +11,8 @@ import type { ClassId } from "./macros";
 export type Patch = { id: string; label: string; date?: string; official: boolean; summary: string };
 
 export const PATCHES: Patch[] = [
+  { id: "dec10", label: "Dec 10 hotfixes", date: "2026-12-10", official: true, summary: "Explosive and Frost Trap fixes for Hunters." },
+  { id: "dec8", label: "Dec 8 hotfixes", date: "2026-12-08", official: true, summary: "Hunter and Warlock pets get 25% more health and do 20% less auto-attack damage." },
   { id: "dec7", label: "Dec 4-7 class tuning", date: "2026-12-07", official: true, summary: "Hunter damage nerfed, Rogue buffed, Bear and Paladin tank threat retuned, Shadow and Elemental buffs." },
   { id: "dec3", label: "Dec 3 hotfixes", date: "2026-12-03", official: true, summary: "Eye for an Eye, Relentless Strikes and Demonic Aegis bug fixes." },
   { id: "dec1", label: "Dec 1 hotfixes", date: "2026-12-01", official: true, summary: "Stamina gives 15 health per point, food, drink and potions restore 25% more, Touch of the Grave skips crowd control, many Mage proc fixes." },
@@ -231,7 +233,15 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   hunter: {
+    dec10: [
+      "Explosive Trap hits reliably, triggers Entrapment, and stacks from several Hunters. Frost Trap stacks from several Hunters too.",
+    ],
+    dec8: [
+      "Pets have 25% more health and do 20% less auto-attack damage. Mend Pet heals 25% more.",
+      "Summon Hawk damage was nerfed too far on Dec 7 and is partly restored.",
+    ],
     dec7: [
+      "Some unused talents from early development were removed, and any points in them were refunded.",
       "Arcane Shot does about 30% less damage, Summon Hawk about 25% less.",
       "Hunter's Mark and Trueshot Aura give 90 ranged Attack Power (were 143 and 100).",
       "Lone Wolf is 15% (was 20%). Volley has a 30 second cooldown.",
@@ -381,6 +391,7 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
   },
   priest: {
     dec7: [
+      "Some unused talents from early development were removed, and any points in them were refunded.",
       "Shadow: Shadow Weaving is 3% per stack (was 2%). Improved Mind Flay is 18/25% per tick (was 10/20%).",
     ],
     dec1: [
@@ -632,6 +643,9 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   warlock: {
+    dec8: [
+      "Pets have 25% more health and do 20% less auto-attack damage. Health Funnel heals 25% more.",
+    ],
     dec3: [
       "Demonology: Demonic Aegis no longer drops Demon Skin or Demon Armor when you enter or leave an instance.",
     ],

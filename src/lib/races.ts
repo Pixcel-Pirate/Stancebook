@@ -75,7 +75,7 @@ export const RACES: Race[] = [
   race("undead", "Undead", "Horde", "race_scourge_male", ["warrior", "paladin", "rogue", "priest", "mage", "warlock"], [
     ["Will of the Forsaken", "spell_shadow_raisedead", "Active · 2 min cooldown", "Breaks Charm, Fear and Sleep. Not usable under Scatter Shot."],
     ["Cannibalize", "ability_racial_cannibalize", "Active · 2 min cooldown", "Eat a nearby corpse to restore 7% health and mana every 2 sec for 10 sec. Restores mana too in Forever."],
-    ["Touch of the Grave", "spell_shadow_fingerofdeath", "Passive · Forever", "New in Forever. Your attacks can drain health from the target, up to 5% of your maximum. Can proc every 15 sec since Oct 26."],
+    ["Touch of the Grave", "spell_shadow_fingerofdeath", "Passive · Forever", "New in Forever. Your attacks can drain health from the target, up to 4% of your maximum (5% before Dec 8), and heals 25% more since Dec 8. Can proc every 15 sec since Oct 26."],
     ["Underwater Breathing", "spell_shadow_demonbreath", "Passive", "You can stay underwater 300% longer."],
   ], ["Touch of Weakness", "Dark Sacrifice"]),
   race("tauren", "Tauren", "Horde", "race_tauren_male", ["warrior", "hunter", "shaman", "druid"], [
