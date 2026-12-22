@@ -11,6 +11,8 @@ import type { ClassId } from "./macros";
 export type Patch = { id: string; label: string; date?: string; official: boolean; summary: string };
 
 export const PATCHES: Patch[] = [
+  { id: "dec17", label: "Dec 17 hotfixes", date: "2026-12-17", official: true, summary: "Arcane Subtlety covers Arcane Wrath and Counterspell, Rain of Fire ignores Haste." },
+  { id: "dec15", label: "Dec 15 hotfixes", date: "2026-12-15", official: true, summary: "Big healer pass for Paladin, Priest and Shaman, Arms Mortal Strike and Spearing Strike buffs, Winter's Chill rework." },
   { id: "dec10", label: "Dec 10 hotfixes", date: "2026-12-10", official: true, summary: "Explosive and Frost Trap fixes for Hunters." },
   { id: "dec8", label: "Dec 8 hotfixes", date: "2026-12-08", official: true, summary: "Hunter and Warlock pets get 25% more health and do 20% less auto-attack damage." },
   { id: "dec7", label: "Dec 4-7 class tuning", date: "2026-12-07", official: true, summary: "Hunter damage nerfed, Rogue buffed, Bear and Paladin tank threat retuned, Shadow and Elemental buffs." },
@@ -47,6 +49,11 @@ const WANDS = "Wands need you to stand still for 0.5 seconds before they shoot."
 
 export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
   warrior: {
+    dec15: [
+      "Arms: Mortal Strike does 150% weapon damage (was 100%). Spearing Strike now gives 15 rage instead of costing it, on a 15 second cooldown.",
+      "Fury: Enrage always triggers when you are crit, for up to 25% more physical damage.",
+      "Protection: Iron Will is 3 ranks, 5/10/15% shorter stuns and fears.",
+    ],
     dec1: [
       "Stamina gives 15 health per point above 20 (was 10). Bandages, food and healing potions heal 25% more, and drinks restore 25% more mana.",
     ],
@@ -132,6 +139,10 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   paladin: {
+    dec15: [
+      "Holy: Holy Shock heals twice as much. Oath of Light is free and adds 600 to Holy Shock and 350 to Flash of Light.",
+      "Holy: Infusion of Light makes Holy Light 1 second faster for the full 15 seconds. Illumination returns 70% of the mana. Light's Vigil costs 20% less.",
+    ],
     dec7: [
       "Righteous Fury gives 80% threat (was 33%). Improved Righteous Fury is 4/8/12% less damage taken.",
       "Seal of Fury, Judgement of Fury and Holy Shield do about 18% less damage. Seal of Fury turns all of its damage into an absorb (was half).",
@@ -390,6 +401,10 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   priest: {
+    dec15: [
+      "Discipline: Penance heals twice as much. Soul Warding makes Power Word: Shield 60% cheaper.",
+      "Power Infusion always buffs both you and the target, and now boosts Power Word: Shield.",
+    ],
     dec7: [
       "Some unused talents from early development were removed, and any points in them were refunded.",
       "Shadow: Shadow Weaving is 3% per stack (was 2%). Improved Mind Flay is 18/25% per tick (was 10/20%).",
@@ -469,6 +484,10 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   shaman: {
+    dec15: [
+      "Restoration: Riptide has an 8 second cooldown, heals at once again and makes Chain Heal 50% stronger on the target.",
+      "Restoration: Purification speeds up Healing Wave and Chain Heal by up to 0.5 seconds. Tidal Focus is up to 10% cheaper heals. Mana Tide Totem gives 25% more mana.",
+    ],
     dec7: [
       "Elemental: Call of Thunder halves Lightning Bolt and Chain Lightning mana cost. Lightning Mastery has a 2 minute cooldown (was 3).",
       "Enhancement: Maelstrom Weapon adds up to 9% spell hit and 3% Lightning Bolt damage per stack.",
@@ -562,6 +581,12 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   mage: {
+    dec17: [
+      "Arcane: Arcane Subtlety now covers Arcane Wrath and Counterspell. Gnome Eureka! works with Arcane Wrath.",
+    ],
+    dec15: [
+      "Frost: Winter's Chill now procs more often from slower Frostbolts, about 50% at 1.5 seconds.",
+    ],
     dec1: [
       "Arcane: Frostfire Bolt no longer double-dips Arcane Blast stacks, and Clearcasting rolls are fixed.",
       "Fire: a back-to-back Pyroblast no longer keeps Heating Up stacks.",
@@ -643,6 +668,9 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   warlock: {
+    dec17: [
+      "Rain of Fire's channel is no longer sped up by Haste.",
+    ],
     dec8: [
       "Pets have 25% more health and do 20% less auto-attack damage. Health Funnel heals 25% more.",
     ],

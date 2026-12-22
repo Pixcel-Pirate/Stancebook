@@ -38,7 +38,7 @@
 ]},
 {"tree":"Restoration","talents":[
 {"n":"Improved Healing Wave","t":1,"c":2,"r":5,"i":"spell_nature_magicimmunity","e":"Cuts Healing Wave cast time by {0.1|0.5} sec."},
-{"n":"Tidal Focus","t":1,"c":3,"r":5,"i":"spell_frost_manarecharge","e":"Cuts healing spell mana cost by {1|5}% and adds {1|5}% hit chance.","s":"c"},
+{"n":"Tidal Focus","t":1,"c":3,"r":5,"i":"spell_frost_manarecharge","e":"Cuts healing spell mana cost by {2|10}% and adds {1|5}% hit chance.","s":"c"},
 {"n":"Mindfulness","t":2,"c":1,"r":3,"i":"spell_nature_sleep","e":"Keeps {17|50}% of your mana regeneration active while casting.","s":"n"},
 {"n":"Natural Grace","t":2,"c":2,"r":3,"i":"spell_nature_healingtouch","e":"Reduces threat from your spells by {5|15}%.","s":"c"},
 {"n":"Totemic Focus","t":2,"c":3,"r":5,"i":"spell_nature_moonglow","e":"Cuts mana cost of totems and spells that summon or move them by {5|25}%.","s":"c"},
@@ -51,6 +51,6 @@
 {"n":"Mana Tide Totem","t":4,"c":3,"r":1,"i":"spell_frost_summonwaterelemental","e":"Totem pulses 88 mana every few seconds to nearby party members.","s":"c"},
 {"n":"Healing Way","t":5,"c":2,"r":3,"i":"spell_nature_healingway","e":"Raises the healing of Healing Wave by {8|25}%.","s":"c"},
 {"n":"Nature's Swiftness","t":5,"c":3,"r":1,"i":"spell_nature_ravenform","e":"Next short Nature spell becomes instant on a three-minute cooldown."},
-{"n":"Purification","t":6,"c":3,"r":5,"i":"spell_frost_wizardmark","e":"Increases healing spell effectiveness by {2|10}%."},
-{"n":"Riptide","t":7,"c":2,"r":1,"i":"spell_nature_riptide","e":"Heals a target and boosts the next Chain Heal on them by 25 percent.","s":"n","p":"Healing Way"}
+{"n":"Purification","t":6,"c":3,"r":5,"i":"spell_frost_wizardmark","e":"Increases healing spell effectiveness by {2|10}% and cuts Healing Wave and Chain Heal cast time by {0.1|0.5} sec."},
+{"n":"Riptide","t":7,"c":2,"r":1,"i":"spell_nature_riptide","e":"Heals a target over time, starting at once, and boosts Chain Heal on them by 50%. 8 sec cooldown.","s":"n","p":"Healing Way"}
 ]}]

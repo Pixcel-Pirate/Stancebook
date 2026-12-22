@@ -53,7 +53,7 @@ const DATA: Record<ClassId, Row[]> = {
     ["Whirlwind", "ability_whirlwind", "Instant · 10 sec cooldown · Berserker Stance", "Hits up to 4 nearby enemies. Uses both weapons in Forever (one in Classic)."],
     ["Pummel", "inv_gauntlets_04", "Instant · 10 sec cooldown · Berserker Stance", "Interrupts a spell and locks that school for 4 sec."],
     ["Recklessness", "ability_criticalstrike", "Instant · 30 min cooldown · Berserker Stance", "Greatly raises critical strike chance and makes you immune to Fear, but you take 20% more damage."],
-    ["Spearing Strike", "inv_spear_01", "Instant · 20 sec cooldown · Melee · Talent", "Talent (Arms, 15 points). Weapon strike with bonus damage against Giants, Dragonkin and mounted targets, and it dismounts them. No two-hander needed since Oct 1."],
+    ["Spearing Strike", "inv_spear_01", "Instant · 15 sec cooldown · Melee · Talent", "Talent (Arms, 15 points). Weapon strike with bonus damage against Giants, Dragonkin and mounted targets, and it dismounts them. No two-hander needed since Oct 1."],
     ["Sweeping Strikes", "ability_rogue_slicedice", "Instant · 30 sec cooldown · Talent", "Talent (Arms, 20 points). Your next 5 melee attacks also strike a second nearby enemy."],
     ["Mortal Strike", "ability_warrior_savageblow", "Instant · 6 sec cooldown · Melee · Talent", "Talent (Arms, 30 points). Heavy weapon strike that reduces healing on the target."],
     ["Piercing Howl", "spell_shadow_deathscream", "Instant · 10 yd · Talent", "Talent (Fury, 10 points). Slows all enemies within 10 yd."],
@@ -332,7 +332,7 @@ const DATA: Record<ClassId, Row[]> = {
     ["Water Shield", "ability_shaman_watershield", "Instant · Talent", "Talent (Restoration, 10 points). New in Forever. Three water globes that restore mana when you are hit."],
     ["Mana Tide Totem", "spell_frost_summonwaterelemental", "Instant · 5 min cooldown · Water totem · Talent", "Talent (Restoration, 15 points), then more ranks from the trainer. Restores mana to your group every 3 sec for 12 sec."],
     ["Nature's Swiftness", "spell_nature_ravenform", "Instant · 3 min cooldown · Talent", "Talent (Restoration, 20 points). Your next Nature spell is instant."],
-    ["Riptide", "spell_nature_riptide", "Instant · 12 sec cooldown · 40 yd · Talent", "Talent (Restoration, 30 points), then more ranks from the trainer. New in Forever. A heal over 15 sec (no upfront heal since Nov 3), and your Chain Heal is stronger on that target."],
+    ["Riptide", "spell_nature_riptide", "Instant · 8 sec cooldown · 40 yd · Talent", "Talent (Restoration, 30 points), then more ranks from the trainer. New in Forever. A heal over 15 sec that ticks at once (Dec 15), and your Chain Heal is stronger on that target."],
   ],
   mage: [
     ["Fireball", "spell_fire_flamebolt", "3.5 sec cast · 35 yd", "Fire bolt with a small burn. Ranks 4–5 hit harder since Oct 8."],

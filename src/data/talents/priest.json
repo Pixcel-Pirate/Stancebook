@@ -12,11 +12,11 @@
 {"n":"Meditation","t":3,"c":4,"r":3,"i":"spell_nature_sleep","e":"Lets {17|50}% of your Mana regeneration continue while casting.","s":"c"},
 {"n":"Improved Inner Fire","t":4,"c":1,"r":3,"i":"spell_holy_innerfire","e":"Raises Inner Fire's Armor bonus by {15|45}% and adds {4|12} charges.","s":"c"},
 {"n":"Improved Mana Burn","t":4,"c":2,"r":2,"i":"spell_shadow_manaburn","e":"Reduces the casting time of Mana Burn by {0.5|1} sec.","s":"c"},
-{"n":"Soul Warding","t":4,"c":3,"r":1,"i":"spell_holy_pureofheart","e":"Shortens Power Word: Shield's cooldown and reduces its mana cost.","s":"n","p":"Improved Power Word: Shield"},
+{"n":"Soul Warding","t":4,"c":3,"r":1,"i":"spell_holy_pureofheart","e":"Shortens Power Word: Shield's cooldown and cuts its mana cost by 60%.","s":"n","p":"Improved Power Word: Shield"},
 {"n":"Penance","t":5,"c":2,"r":1,"i":"spell_holy_penance","e":"Fires a short volley of holy light that heals allies or damages enemies.","s":"n"},
 {"n":"Renewed Hope","t":5,"c":3,"r":5,"i":"spell_holy_holyprotection","e":"Adds {2|10}% crit chance to heals on Weakened Soul targets and cuts its remaining duration by {1|5} sec.","s":"n","p":"Soul Warding"},
 {"n":"Divine Aegis","t":6,"c":3,"r":3,"i":"spell_holy_devineaegis","e":"Non-periodic critical heals shield the target for {5|15}% of the amount healed, up to 1200, lasting 12 sec.","s":"n"},
-{"n":"Power Infusion","t":7,"c":2,"r":1,"i":"spell_holy_powerinfusion","e":"Boosts the target's spell damage and healing for 15 seconds.","s":"c","p":"Penance"}
+{"n":"Power Infusion","t":7,"c":2,"r":1,"i":"spell_holy_powerinfusion","e":"Boosts your and the target's spell damage and healing for 15 seconds, Power Word: Shield included.","s":"c","p":"Penance"}
 ]},
 {"tree":"Holy","talents":[
 {"n":"Twilight Focus","t":1,"c":1,"r":3,"i":"spell_holy_healingfocus","e":"Gives your spells a {23|70}% chance to keep casting time when you take damage.","s":"c"},

@@ -362,7 +362,7 @@ export const SHAMAN_MACROS: Macro[] = [
     classId: "shaman",
     name: "Mouseover Riptide",
     summary: "Forever Restoration capstone. Instant HoT, and it buffs the next Chain Heal.",
-    how: "Riptide is the Resto 31-point talent: a 15 second HoT (no upfront heal since Nov 3, 12 second cooldown), and Chain Heal heals the target 25% more. Mouseover the tank or the incoming spike. This is the pre-hot, not the big heal.",
+    how: "Riptide is the Resto 31-point talent: a 15 second HoT that ticks at once, on an 8 second cooldown (Dec 15), and Chain Heal heals the target 50% more. Mouseover the tank or the incoming spike. This is the pre-hot, not the big heal.",
     when: "Tank before the hit. Anyone who needs an instant. Then Chain Heal the melee.",
     category: "heal",
     specs: ["restoration"],
@@ -371,7 +371,7 @@ export const SHAMAN_MACROS: Macro[] = [
     talent: true,
     forever: true,
     lines: [
-      { code: "#showtooltip Riptide", why: "HoT, 12 sec cooldown. Resto capstone." },
+      { code: "#showtooltip Riptide", why: "HoT, 8 sec cooldown. Resto capstone." },
       {
         code: "/cast [@mouseover,help,nodead][@target,help,nodead][@player] Riptide",
         why: "Riptide the mouseover, else friendly target, else self.",
