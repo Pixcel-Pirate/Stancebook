@@ -11,6 +11,7 @@ import { ArmoryView } from "@/components/armory-view";
 import { KeybindsView } from "@/components/keybinds-view";
 import { ProfessionsView } from "@/components/professions-view";
 import { UpdateButton } from "@/components/update-button";
+import { MoreList, PhoneTabBar, PhoneTopBar, Sheet, usePhone, type MoreItem, type PhoneTab } from "@/components/phone-nav";
 import { ActionBar, dragMacro } from "@/components/action-bar";
 import { AbilityTip, CLASS_ICON, ClassIcon, IconArt, primaryAbility, SpellIcon } from "@/components/spell-icon";
 import { PROFESSIONS, type ProfessionId } from "@/lib/professions";
@@ -199,7 +200,7 @@ function PatchStrip({ classId, onOpenNotes }: { classId: ClassId; onOpenNotes: (
   return (
     <section
       aria-label={`${latest.label} for ${label}`}
-      className="patch-strip shrink-0 px-3 pt-[max(0.5rem,env(safe-area-inset-top))] pb-2 sm:px-5"
+      className="patch-strip shrink-0 px-3 max-sm:hidden pt-[max(0.5rem,env(safe-area-inset-top))] pb-2 sm:px-5"
     >
       <div className="flex items-center gap-2.5">
         <ScrollText className="size-4 shrink-0 text-cls" />
@@ -244,6 +245,9 @@ export function AppShell() {
   const { has, toggle } = useFavorites();
   const [savedOnly, setSavedOnly] = useState(false);
   const [seen, setSeen] = useStored<Seen>("stancebook-patch-seen", () => ({}), isSeen);
+  const phone = usePhone();
+  const [classSheet, setClassSheet] = useState(false);
+  const [moreSheet, setMoreSheet] = useState(false);
 
   /** Clicking a class (or opening its patch notes) marks the newest patch as read for it. */
   function markSeen(id: ClassId) {
@@ -315,12 +319,22 @@ export function AppShell() {
       .filter((s) => s.items.length > 0);
   }, [filtered, meta.categories]);
 
+  const openNotes = () => {
+    markSeen(classId);
+    patch({ tab: "patches", profs: false, m: undefined });
+  };
+  const moreCurrent: MoreItem | undefined = profs ? "profs" : MORE_TABS.includes(tab) ? (tab as MoreItem) : undefined;
+  const phoneTab: PhoneTab = moreCurrent ? "more" : (tab as PhoneTab);
+
   return (
     <div className="flex h-full flex-col">
-      <PatchStrip classId={classId} onOpenNotes={() => {
-          markSeen(classId);
-          patch({ tab: "patches", profs: false });
-        }} />
+      <PatchStrip classId={classId} onOpenNotes={openNotes} />
+      <PhoneTopBar
+        crest={profs ? <ProfCrest size={30} on /> : <ClassCrest id={classId} size={30} on />}
+        label={profs ? "Professions" : meta.label}
+        onPickClass={() => setClassSheet(true)}
+        extra={phone && <UpdateButton />}
+      />
       <div className="flex min-h-0 flex-1">
         {/* Class rail, like the bookmark tabs down the side of the in-game spellbook */}
         <nav
@@ -380,7 +394,7 @@ export function AppShell() {
 
         <div className="flex min-w-0 flex-1 flex-col">
           {/* Class banner */}
-          <header className="shrink-0 px-3 pt-3 sm:px-5">
+          <header className="shrink-0 px-3 pt-3 max-sm:hidden sm:px-5">
             <div className="banner">
               <span key={profs ? "profs" : classId} className="sweep" aria-hidden />
               {profs ? (
@@ -404,7 +418,7 @@ export function AppShell() {
                   </p>
                 </div>
                 <div className="flex items-center gap-3">
-                  <UpdateButton />
+                  {!phone && <UpdateButton />}
                   <p className="hidden text-right leading-tight sm:block">
                     <span className="block font-display text-base font-semibold tracking-[0.24em] text-glow-hi uppercase">Stancebook</span>
                     <span className="block text-xs tracking-[0.04em] text-fg-soft">WoW Forever macros</span>
@@ -469,6 +483,17 @@ export function AppShell() {
             </div>
           </header>
 
+          {profs && (
+            <nav className="flex shrink-0 overflow-x-auto border-b border-line px-1 no-scrollbar sm:hidden" aria-label="Professions">
+              {PROFESSIONS.map((g) => (
+                <button key={g.id} type="button" onClick={() => patch({ prof: g.id })} aria-current={prof === g.id ? "page" : undefined} className="tab">
+                  <img src={ICON_CDN + g.icon + ".jpg"} alt="" width={20} height={20} draggable={false} className="size-5 rounded ring-1 ring-line" />
+                  {g.name}
+                </button>
+              ))}
+            </nav>
+          )}
+
           <main className="book flex min-h-0 flex-1 flex-col p-3 sm:px-5">
             {profs ? (
               <section className="page h-full min-h-0 overflow-y-auto">
@@ -481,7 +506,8 @@ export function AppShell() {
                 {/* Spell list */}
                 <section className={cn("page min-h-0 overflow-y-auto", selected && "hidden lg:block")}>
                   <div key={classId} className="page-in flex flex-col gap-4 px-4 py-5 sm:px-6">
-                    <p className="max-w-prose text-[15px] leading-relaxed text-fg-soft">{guide.intro}</p>
+                    <p className="max-w-prose text-[15px] leading-relaxed text-fg-soft max-sm:hidden">{guide.intro}</p>
+                    <ThisWeek classId={classId} onOpen={openNotes} />
 
                     <label className="relative block">
                       <span className="sr-only">Search macros</span>
@@ -507,7 +533,7 @@ export function AppShell() {
                     </label>
 
                     <div className="flex flex-col gap-2">
-                      <div className="flex flex-wrap gap-1.5">
+                      <div className="flex gap-1.5 max-sm:-mx-4 max-sm:overflow-x-auto max-sm:px-4 max-sm:no-scrollbar sm:flex-wrap">
                         {meta.specs.map((s) => (
                           <button
                             key={s.id}
@@ -520,7 +546,7 @@ export function AppShell() {
                           </button>
                         ))}
                       </div>
-                      <div className="flex flex-wrap gap-1.5">
+                      <div className="flex gap-1.5 max-sm:-mx-4 max-sm:overflow-x-auto max-sm:px-4 max-sm:no-scrollbar sm:flex-wrap">
                         {catOptions.map((c) => (
                           <button
                             key={c.id}
@@ -670,11 +696,91 @@ export function AppShell() {
           </main>
 
           {/* Action bar: drag macros in */}
-          {!profs && tab === "macros" && (
+          {!phone && !profs && tab === "macros" && (
             <ActionBar classId={classId} starters={starters} selectedId={selected?.id} onOpen={(id) => patch({ m: id })} />
           )}
         </div>
       </div>
+
+      <PhoneTabBar
+        current={phoneTab}
+        onPick={(t) => {
+          if (t === "more") return setMoreSheet(true);
+          if (t === "patches") return openNotes();
+          patch({ tab: t, profs: false, m: undefined });
+        }}
+      />
+
+      <Sheet open={classSheet} onClose={() => setClassSheet(false)} title="Pick a class">
+        <div className="grid grid-cols-3 gap-2">
+          {CLASS_META.map((c) => {
+            const on = !profs && classId === c.id;
+            return (
+              <button
+                key={c.id}
+                type="button"
+                onClick={() => (pickClass(c.id), setClassSheet(false))}
+                aria-pressed={on}
+                aria-label={`${c.label}, ${changesText(latestCount(c.id))} in ${PATCHES[0].label}`}
+                className={cn(
+                  "flex flex-col items-center gap-1.5 rounded-2xl py-3 active:scale-[0.97]",
+                  on ? "bg-white/[0.06] shadow-[inset_0_0_0_1px_var(--cls)]" : "bg-white/[0.02] shadow-[inset_0_0_0_1px_var(--color-line)]",
+                )}
+              >
+                <span className="relative">
+                  <ClassCrest id={c.id} size={40} on />
+                  <ChangeBadge id={c.id} seen={seen} />
+                </span>
+                <span className="text-sm font-semibold" style={{ color: CLASS_COLOR[c.id] }}>{c.label}</span>
+              </button>
+            );
+          })}
+        </div>
+        <button
+          type="button"
+          onClick={() => (patch({ profs: true }), setClassSheet(false))}
+          aria-pressed={profs}
+          className="mt-2 flex h-14 w-full items-center gap-3 rounded-2xl bg-white/[0.02] px-3 shadow-[inset_0_0_0_1px_var(--color-line)]"
+        >
+          <ProfCrest size={34} on />
+          <span className="font-semibold" style={{ color: PROF_COLOR }}>Professions</span>
+        </button>
+      </Sheet>
+
+      <Sheet open={moreSheet} onClose={() => setMoreSheet(false)} title="More">
+        <MoreList
+          current={moreCurrent}
+          onPick={(id) => {
+            patch(id === "profs" ? { profs: true } : { tab: id, profs: false, m: undefined });
+            setMoreSheet(false);
+          }}
+        />
+      </Sheet>
     </div>
+  );
+}
+
+const MORE_TABS: Tab[] = ["abilities", "keybinds", "races", "armory", "guide", "forever"];
+
+/** Phone only: what the newest patch changed for this class, right above the macros. */
+function ThisWeek({ classId, onOpen }: { classId: ClassId; onOpen: () => void }) {
+  // the newest patch that touched this class, so a quiet week still shows its last real change
+  const latest = PATCHES.find((p) => PATCH_NOTES[classId][p.id]?.length) ?? PATCHES[0];
+  const notes = PATCH_NOTES[classId][latest.id] ?? [];
+  const label = classMeta(classId).label;
+  const fresh = latest.id === PATCHES[0].id;
+  return (
+    <button
+      type="button"
+      onClick={onOpen}
+      className="flex flex-col gap-1.5 rounded-2xl bg-white/[0.035] p-3.5 text-left shadow-[inset_0_0_0_1px_var(--color-line)] active:bg-white/[0.06] sm:hidden"
+    >
+      <span className="flex w-full items-center justify-between gap-2">
+        <span className="font-display text-xs font-semibold tracking-[0.12em] text-cls uppercase">{fresh ? "This week" : `Latest for ${label}`} · {latest.label}</span>
+        <span className="shrink-0 text-sm text-fg-soft">Notes ›</span>
+      </span>
+      <span className="line-clamp-2 font-semibold text-fg">{notes[0] ?? `No changes for ${label}. ${latest.summary}`}</span>
+      {notes.length > 1 && <span className="text-sm text-fg-faint">+{notes.length - 1} more {label.toLowerCase()} {notes.length === 2 ? "change" : "changes"}</span>}
+    </button>
   );
 }
