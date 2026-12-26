@@ -56,7 +56,6 @@ export function TalentsView({ classId }: { classId: ClassId }) {
     if (!m || m[1] !== classId) return;
     setSpent(decode(trees, m[2], max));
     history.replaceState(null, "", location.pathname + location.search);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [classId]);
 
   function click(tree: number, t: Talent, remove: boolean, all: boolean) {
