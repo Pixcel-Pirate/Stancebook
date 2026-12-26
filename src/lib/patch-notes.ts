@@ -11,6 +11,9 @@ import type { ClassId } from "./macros";
 export type Patch = { id: string; label: string; date?: string; official: boolean; summary: string };
 
 export const PATCHES: Patch[] = [
+  { id: "dec23", label: "Dec 23 build", date: "2026-12-23", official: false, summary: "Reckless Swings and Sniper Shot cooldown fixes, pets and demons hit harder against creature types, 20 foods and drinks heal 25% more." },
+  { id: "dec22", label: "Dec 22 Mage tuning", date: "2026-12-22", official: true, summary: "Fire and Arcane Mage damage buffed 9-19%. Frost unchanged, more Mage changes promised for January." },
+  { id: "dec18", label: "Dec 18 hotfixes", date: "2026-12-18", official: true, summary: "Iron Will fixed, Camping buffs no longer lost to similar buffs, free riding training for Paladins and Warlocks who missed it." },
   { id: "dec17", label: "Dec 17 hotfixes", date: "2026-12-17", official: true, summary: "Arcane Subtlety covers Arcane Wrath and Counterspell, Rain of Fire ignores Haste." },
   { id: "dec15", label: "Dec 15 hotfixes", date: "2026-12-15", official: true, summary: "Big healer pass for Paladin, Priest and Shaman, Arms Mortal Strike and Spearing Strike buffs, Winter's Chill rework." },
   { id: "dec10", label: "Dec 10 hotfixes", date: "2026-12-10", official: true, summary: "Explosive and Frost Trap fixes for Hunters." },
@@ -49,6 +52,12 @@ const WANDS = "Wands need you to stand still for 0.5 seconds before they shoot."
 
 export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
   warrior: {
+    dec23: [
+      "Fury: Reckless Swings now triggers a 1.5 second global cooldown (was 1 second).",
+    ],
+    dec18: [
+      "Iron Will now really shortens fears and stuns. It was bugged before.",
+    ],
     dec15: [
       "Arms: Mortal Strike does 150% weapon damage (was 100%). Spearing Strike now gives 15 rage instead of costing it, on a 15 second cooldown.",
       "Fury: Enrage always triggers when you are crit, for up to 25% more physical damage.",
@@ -139,6 +148,10 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   paladin: {
+    dec18: [
+      "Missed Apprentice Riding after your level 40 class quest? Danitha Morr (Bandarion Keep) or Lord Grayson Shadowbreaker (Stormwind Cathedral) now teach it for free.",
+      "Blessing of Wisdom no longer wipes Camping buffs. The Camping buff just pauses while Wisdom is up.",
+    ],
     dec15: [
       "Holy: Holy Shock heals twice as much. Oath of Light is free and adds 600 to Holy Shock and 350 to Flash of Light.",
       "Holy: Infusion of Light makes Holy Light 1 second faster for the full 15 seconds. Illumination returns 70% of the mana. Light's Vigil costs 20% less.",
@@ -244,6 +257,13 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   hunter: {
+    dec23: [
+      "Marksmanship: all three Sniper Shot ranks now share one 15 second cooldown.",
+      "Pets and your hawk gain attack power against each creature type (amounts aren't in the game files yet).",
+    ],
+    dec18: [
+      "Creature-specific attack power set bonuses now count for ranged attacks too.",
+    ],
     dec10: [
       "Explosive Trap hits reliably, triggers Entrapment, and stacks from several Hunters. Frost Trap stacks from several Hunters too.",
     ],
@@ -581,6 +601,11 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   mage: {
+    dec22: [
+      "Fire: Fireball +13%, Pyroblast +11%, Scorch +12% and Fire Blast +9% base damage (damage over time unchanged).",
+      "Arcane: Arcane Missiles +13%, Arcane Blast +14% and Arcane Wrath +19% base damage.",
+      "Frost and mana costs are unchanged. Blizzard says more Mage changes come in January.",
+    ],
     dec17: [
       "Arcane: Arcane Subtlety now covers Arcane Wrath and Counterspell. Gnome Eureka! works with Arcane Wrath.",
     ],
@@ -668,6 +693,12 @@ export const PATCH_NOTES: Record<ClassId, ClassNotes> = {
     ],
   },
   warlock: {
+    dec23: [
+      "Demons gain attack power against each creature type, plus spell damage against Beasts and Demons (amounts aren't in the game files yet).",
+    ],
+    dec18: [
+      "Missed Apprentice Riding after your level 40 class quest? Zevrost (Orgrimmar) or Ursula Deline (Stormwind) now teach it for free.",
+    ],
     dec17: [
       "Rain of Fire's channel is no longer sped up by Haste.",
     ],
